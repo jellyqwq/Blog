@@ -1,6 +1,6 @@
 ---
 home: true
-layout: BlogHome
+layout: Blog
 icon: home
 title: BlogHome
 # heroImage: /assets/homepage-background.jpg
