@@ -11,11 +11,21 @@
     "docs:update-package": "pnpm dlx vp-update"
   },
   "devDependencies": {
-    "@vuepress/client": "2.0.0-rc.0",
-    "@vuepress/plugin-docsearch": "2.0.0-rc.0",
-    "vue": "^3.4.5",
-    "vuepress": "2.0.0-rc.0",
-    "vuepress-plugin-feed2": "2.0.0-rc.10",
-    "vuepress-theme-hope": "2.0.0-rc.10"
-  }
+    "@vue/repl": "^4.7.2",
+    "@vuepress/bundler-vite": "2.0.0-rc.32",
+    "@vuepress/plugin-docsearch": "2.0.0-rc.139",
+    "@vuepress/plugin-feed": "2.0.0-rc.139",
+    "@vuepress/plugin-pwa": "2.0.0-rc.139",
+    "@vuepress/plugin-revealjs": "2.0.0-rc.139",
+    "chart.js": "^4.6.2",
+    "echarts": "^6.1.0",
+    "flowchart.ts": "^4.0.0",
+    "katex": "^0.19.1",
+    "mermaid": "^12.4.0",
+    "sass-embedded": "^1.108.2",
+    "vue": "^3.5.46",
+    "vuepress": "2.0.0-rc.32",
+    "vuepress-theme-hope": "2.0.0-rc.111"
+  },
+  "packageManager": "pnpm@8.15.9+sha512.499434c9d8fdd1a2794ebf4552b3b25c0a633abcee5bb15e7b5de90f32f47b513aca98cd5cfd001c31f0db454bc3804edccd578501e4ca293a6816166bbd9f81"
 }

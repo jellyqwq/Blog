@@ -12,9 +12,9 @@ export default hopeTheme({
     url: "https://blog.mutsumi.work",
   },
 
-  headerDepth: 4,
-
-  iconAssets: "iconfont",
+  toc: {
+    levels: [2, 4],
+  },
 
   logo: "/assets/icon/cucumber.svg",
 
@@ -28,7 +28,6 @@ export default hopeTheme({
   blog: {
     description: "mortis 👐 🎸",
     avatar : "/assets/icon/avatar.jpg",
-    roundAvatar: true,
     name: "mutsumi🥒",
     intro: "/about/",
 
@@ -68,8 +67,56 @@ export default hopeTheme({
 
   copyright: "MIT Licensed | Copyright © 2020-Present Jelly",
 
+  markdown: {
+    align: true,
+    attrs: true,
+    chartjs: true,
+    codeTabs: true,
+    demo: true,
+    echarts: true,
+    figure: true,
+    flowchart: true,
+    gfm: true,
+    imgLazyload: true,
+    imgSize: true,
+    include: true,
+    math: {
+      type: "katex",
+    },
+    mark: true,
+    mermaid: true,
+    playground: {
+      presets: ["ts", "vue"],
+    },
+    revealjs: {
+      plugins: ["highlight", "math", "search", "notes", "zoom"],
+    },
+    stylize: [
+      {
+        matcher: "Recommended",
+        replacer: ({ tag }: { tag: string }) => {
+          if (tag === "em")
+            return {
+              tag: "Badge",
+              attrs: { type: "tip" },
+              content: "Recommended",
+            };
+        },
+      },
+    ],
+    sub: true,
+    sup: true,
+    tabs: true,
+    vPre: true,
+    vuePlayground: true,
+  },
+
   plugins: {
     blog: true,
+
+    icon: {
+      assets: "iconify",
+    },
 
     comment: {
       provider: "Giscus",
@@ -90,104 +137,112 @@ export default hopeTheme({
       rss: true,
     },
 
-    // all features are enabled for demo, only preserve features you need here
-    mdEnhance: {
-      align: true,
-      attrs: true,
-      chart: true,
-      codetabs: true,
-      demo: true,
-      echarts: true,
-      figure: true,
-      flowchart: true,
-      gfm: true,
-      imgLazyload: true,
-      imgSize: true,
-      include: true,
-      katex: true,
-      mark: true,
-      mermaid: true,
-      playground: {
-        presets: ["ts", "vue"],
-      },
-      presentation: {
-        plugins: ["highlight", "math", "search", "notes", "zoom"],
-      },
-      stylize: [
-        {
-          matcher: "Recommended",
-          replacer: ({ tag }) => {
-            if (tag === "em")
-              return {
-                tag: "Badge",
-                attrs: { type: "tip" },
-                content: "Recommended",
-              };
+    docsearch: {
+      appId: "XG6T20O6V1",
+      apiKey: "8e85ed2718638ea7ad9b9f6e2c7890aa",
+      indices: ["jellyqwq"],
+      placeholder: "搜索文档",
+      translations: {
+        button: {
+          buttonText: "搜索文档",
+          buttonAriaLabel: "搜索文档",
+        },
+        modal: {
+          searchBox: {
+            clearButtonTitle: "清除查询条件",
+            clearButtonAriaLabel: "清除查询条件",
+            closeButtonText: "取消",
+            closeButtonAriaLabel: "取消",
+          },
+          startScreen: {
+            recentSearchesTitle: "搜索历史",
+            noRecentSearchesText: "没有搜索历史",
+            saveRecentSearchButtonTitle: "保存至搜索历史",
+            removeRecentSearchButtonTitle: "从搜索历史中移除",
+            favoriteSearchesTitle: "收藏",
+            removeFavoriteSearchButtonTitle: "从收藏中移除",
+          },
+          errorScreen: {
+            titleText: "无法获取结果",
+            helpText: "你可能需要检查你的网络连接",
+          },
+          footer: {
+            selectText: "选择",
+            navigateText: "切换",
+            closeText: "关闭",
+            poweredByText: "搜索提供者",
+          },
+          noResultsScreen: {
+            noResultsText: "无法找到相关结果",
+            suggestedQueryText: "你可以尝试查询",
+            reportMissingResultsText: "你认为该查询应该有结果？",
+            reportMissingResultsLinkText: "点击反馈",
           },
         },
-      ],
-      sub: true,
-      sup: true,
-      tabs: true,
-      vPre: true,
-      vuePlayground: true,
+      },
     },
 
-    // uncomment these if you want a PWA
-    // pwa: {
-    //   favicon: "/favicon.ico",
-    //   cacheHTML: true,
-    //   cachePic: true,
-    //   appendBase: true,
-    //   apple: {
-    //     icon: "/assets/icon/apple-icon-152.png",
-    //     statusBarColor: "black",
-    //   },
-    //   msTile: {
-    //     image: "/assets/icon/ms-icon-144.png",
-    //     color: "#ffffff",
-    //   },
-    //   manifest: {
-    //     icons: [
-    //       {
-    //         src: "/assets/icon/chrome-mask-512.png",
-    //         sizes: "512x512",
-    //         purpose: "maskable",
-    //         type: "image/png",
-    //       },
-    //       {
-    //         src: "/assets/icon/chrome-mask-192.png",
-    //         sizes: "192x192",
-    //         purpose: "maskable",
-    //         type: "image/png",
-    //       },
-    //       {
-    //         src: "/assets/icon/chrome-512.png",
-    //         sizes: "512x512",
-    //         type: "image/png",
-    //       },
-    //       {
-    //         src: "/assets/icon/chrome-192.png",
-    //         sizes: "192x192",
-    //         type: "image/png",
-    //       },
-    //     ],
-    //     shortcuts: [
-    //       {
-    //         name: "Demo",
-    //         short_name: "Demo",
-    //         url: "/demo/",
-    //         icons: [
-    //           {
-    //             src: "/assets/icon/guide-maskable.png",
-    //             sizes: "192x192",
-    //             purpose: "maskable",
-    //             type: "image/png",
-    //           },
-    //         ],
-    //       },
-    //     ],
-    //   },
-    // },
+    pwa: {
+      favicon: "/favicon.ico",
+      themeColor: "#46bd87",
+      showInstall: true,
+      cacheHTML: true,
+      cacheImage: true,
+      appendBase: true,
+      update: "hint",
+
+      apple: {
+        icon: "/assets/icon/apple-icon-152.png",
+      },
+
+      manifest: {
+        name: "Mutsumi's Blog",
+        short_name: "Mutsumi",
+        description: "Mutsumi's Blog",
+        display: "standalone",
+        start_url: "/",
+        scope: "/",
+        background_color: "#ffffff",
+        theme_color: "#46bd87",
+        icons: [
+          {
+            src: "/assets/icon/chrome-mask-512.png",
+            sizes: "512x512",
+            purpose: "maskable",
+            type: "image/png",
+          },
+          {
+            src: "/assets/icon/chrome-mask-192.png",
+            sizes: "192x192",
+            purpose: "maskable",
+            type: "image/png",
+          },
+          {
+            src: "/assets/icon/chrome-512.png",
+            sizes: "512x512",
+            type: "image/png",
+          },
+          {
+            src: "/assets/icon/chrome-192.png",
+            sizes: "192x192",
+            type: "image/png",
+          },
+        ],
+        shortcuts: [
+          {
+            name: "首页",
+            short_name: "首页",
+            url: "/",
+            icons: [
+              {
+                src: "/assets/icon/chrome-192.png",
+                sizes: "192x192",
+                type: "image/png",
+              },
+            ],
+          },
+        ],
+      },
+    },
   },
 });
