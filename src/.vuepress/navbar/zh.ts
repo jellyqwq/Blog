@@ -19,4 +19,9 @@ export const zhNavbar = navbar([
       },
     ],
   },
+  // {
+  //   text: "足迹",
+  //   icon: "mdi:foot-print",
+  //   link: "/posts/travel/",
+  // },
 ]);
