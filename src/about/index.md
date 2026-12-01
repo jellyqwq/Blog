@@ -1,5 +1,5 @@
 ---
-icon: info
+icon: cib:about-me
 article: false
 ---
 # 关于我

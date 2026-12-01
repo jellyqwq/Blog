@@ -4,7 +4,7 @@ export const zhSidebar = sidebar({
   "/": [
     {
       text: "文章",
-      icon: "note",
+      icon: "ic:baseline-article",
       prefix: "posts/tech/",
       collapsible: true,
       expanded: false,
@@ -12,7 +12,7 @@ export const zhSidebar = sidebar({
     },
     {
       text: "生活",
-      icon: "note",
+      icon: "boxicons:clover-filled",
       prefix: "posts/life/",
       collapsible: true,
       expanded: false,
@@ -20,7 +20,7 @@ export const zhSidebar = sidebar({
     },
     {
       text: "足迹",
-      icon: "mdi:foot-print",
+      icon: "at-icons:person-walk",
       prefix: "posts/travel/",
       collapsible: true,
       expanded: false,
@@ -28,7 +28,7 @@ export const zhSidebar = sidebar({
     },
     {
       text: "关于",
-      icon: "info",
+      icon: "ix:about-filled",
       prefix: "about/",
       collapsible: true,
       expanded: false,
