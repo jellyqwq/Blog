@@ -1,0 +1,74 @@
+import{f as e,p as t,x as n}from"./app-bALe86Tq.js";import{t as r}from"./plugin-vue_export-helper-BDNMzG2s.js";var i=JSON.parse(`{"path":"/posts/tech/4.html","title":"json结构","lang":"zh-CN","frontmatter":{"title":"json结构","date":"2022-09-22T00:00:00.000Z","category":["编程开发"],"tag":["JSON"],"description":"基本概念 JSON(JavaScript Object Notation) 是一种轻量级的数据交换格式。 易于人阅读和编写。同时也易于机器解析和生成。 它基于JavaScript Programming Language, Standard ECMA-262 3rd Edition - December 1999的一个子集。 JSON采用完全独立于语言...","head":[["script",{"type":"application/ld+json"},"{\\"@context\\":\\"https://schema.org\\",\\"@type\\":\\"Article\\",\\"headline\\":\\"json结构\\",\\"image\\":[\\"\\"],\\"datePublished\\":\\"2022-09-22T00:00:00.000Z\\",\\"dateModified\\":\\"2026-10-19T04:49:16.000Z\\",\\"author\\":[{\\"@type\\":\\"Person\\",\\"name\\":\\"Jelly\\",\\"url\\":\\"https://blog.mutsumi.work\\"}]}"],["meta",{"property":"og:url","content":"https://blog.mutsumi.work/posts/tech/4.html"}],["meta",{"property":"og:site_name","content":"Mutsumi's Blog "}],["meta",{"property":"og:title","content":"json结构"}],["meta",{"property":"og:description","content":"基本概念 JSON(JavaScript Object Notation) 是一种轻量级的数据交换格式。 易于人阅读和编写。同时也易于机器解析和生成。 它基于JavaScript Programming Language, Standard ECMA-262 3rd Edition - December 1999的一个子集。 JSON采用完全独立于语言..."}],["meta",{"property":"og:type","content":"article"}],["meta",{"property":"og:locale","content":"zh-CN"}],["meta",{"property":"og:updated_time","content":"2026-10-19T04:49:16.000Z"}],["meta",{"property":"article:tag","content":"JSON"}],["meta",{"property":"article:published_time","content":"2022-09-22T00:00:00.000Z"}],["meta",{"property":"article:modified_time","content":"2026-10-19T04:49:16.000Z"}]]},"git":{"createdTime":1683476949000,"updatedTime":1792385356000,"contributors":[{"name":"jellycreator","username":"jellycreator","email":"577430840@qq.com","commits":1,"url":"https://github.com/jellycreator"},{"name":"jellyqwq","username":"jellyqwq","email":"577430840@qq.com","commits":1,"url":"https://github.com/jellyqwq"},{"name":"mutsumi","username":"mutsumi","email":"577430840@qq.com","commits":1,"url":"https://github.com/mutsumi"}]},"readingTime":{"minutes":1.75,"words":526},"filePathRelative":"posts/tech/4.md","excerpt":"<h3>基本概念</h3>\\n<p>JSON(JavaScript Object Notation) 是一种轻量级的数据交换格式。 易于人阅读和编写。同时也易于机器解析和生成。 它基于JavaScript Programming Language, Standard ECMA-262 3rd Edition - December 1999的一个子集。 JSON采用完全独立于语言的文本格式，但是也使用了类似于C语言家族的习惯（包括C, C++, C#, Java, JavaScript, Perl, Python等）。 这些特性使JSON成为理想的数据交换语言。</p>\\n<h3>结构</h3>\\n<p>通用json主要由以下几种类型构成</p>","autoDesc":true}`),a={name:`4.md`};function o(r,i,a,o,s,c){return n(),e(`div`,null,[...i[0]||=[t(`<h3 id="基本概念" tabindex="-1"><a class="header-anchor" href="#基本概念"><span>基本概念</span></a></h3><p>JSON(JavaScript Object Notation) 是一种轻量级的数据交换格式。 易于人阅读和编写。同时也易于机器解析和生成。 它基于JavaScript Programming Language, Standard ECMA-262 3rd Edition - December 1999的一个子集。 JSON采用完全独立于语言的文本格式，但是也使用了类似于C语言家族的习惯（包括C, C++, C#, Java, JavaScript, Perl, Python等）。 这些特性使JSON成为理想的数据交换语言。</p><h3 id="结构" tabindex="-1"><a class="header-anchor" href="#结构"><span>结构</span></a></h3><p>通用json主要由以下几种类型构成</p><ol><li>列表</li><li>字典</li><li>数字(十进制整形和浮点型)</li><li>字符串</li></ol><h3 id="特性" tabindex="-1"><a class="header-anchor" href="#特性"><span>特性</span></a></h3><ol><li>json格式不支持注释, 因此并不适合用作配置文件</li><li>字符串的声明只能使用双引号&gt;&quot;&lt;</li></ol><p>结合具体的实例看-微博热搜api-&gt;<a href="https://weibo.com/ajax/side/hotSearch" target="_blank" rel="noopener noreferrer">https://weibo.com/ajax/side/hotSearch</a><br> 以下节选了realtime变量的两个, 用&gt;//&lt;表示对该行的解释, 实际json并不可注释</p><div class="language- line-numbers-mode" data-highlighter="shiki" data-ext="" style="--shiki-light:#383A42;--shiki-dark:#abb2bf;--shiki-light-bg:#FAFAFA;--shiki-dark-bg:#282c34;"><pre class="shiki shiki-themes one-light one-dark-pro vp-code"><code class="language-"><span class="line"><span>{</span></span>
+<span class="line"><span>    &quot;ok&quot;: 1,</span></span>
+<span class="line"><span>    &quot;data&quot;: {</span></span>
+<span class="line"><span>        &quot;realtime&quot;: [</span></span>
+<span class="line"><span>            {</span></span>
+<span class="line"><span>                &quot;num&quot;: 1863891,</span></span>
+<span class="line"><span>                &quot;expand&quot;: 0,</span></span>
+<span class="line"><span>                &quot;star_word&quot;: 0,</span></span>
+<span class="line"><span>                &quot;fun_word&quot;: 1,</span></span>
+<span class="line"><span>                &quot;ad_info&quot;: &quot;&quot;,</span></span>
+<span class="line"><span>                &quot;subject_querys&quot;: &quot;综艺|100道光芒&quot;,</span></span>
+<span class="line"><span>                &quot;mid&quot;: &quot;4815354116967729&quot;,</span></span>
+<span class="line"><span>                &quot;channel_type&quot;: &quot;Entertainment&quot;,</span></span>
+<span class="line"><span>                &quot;label_name&quot;: &quot;热&quot;,</span></span>
+<span class="line"><span>                &quot;topic_flag&quot;: 1,</span></span>
+<span class="line"><span>                &quot;onboard_time&quot;: 1663600291,</span></span>
+<span class="line"><span>                &quot;subject_label&quot;: &quot;综艺&quot;,</span></span>
+<span class="line"><span>                &quot;category&quot;: &quot;综艺&quot;,</span></span>
+<span class="line"><span>                &quot;raw_hot&quot;: 1863891,</span></span>
+<span class="line"><span>                &quot;icon_desc&quot;: &quot;热&quot;,</span></span>
+<span class="line"><span>                &quot;word_scheme&quot;: &quot;#00后发朋友圈吐槽公司被开除#&quot;,</span></span>
+<span class="line"><span>                &quot;icon_desc_color&quot;: &quot;#ff9406&quot;,</span></span>
+<span class="line"><span>                &quot;note&quot;: &quot;00后发朋友圈吐槽公司被开除&quot;,</span></span>
+<span class="line"><span>                &quot;small_icon_desc&quot;: &quot;热&quot;,</span></span>
+<span class="line"><span>                &quot;small_icon_desc_color&quot;: &quot;#ff9406&quot;,</span></span>
+<span class="line"><span>                &quot;flag_desc&quot;: &quot;综艺&quot;,</span></span>
+<span class="line"><span>                &quot;is_hot&quot;: 1,</span></span>
+<span class="line"><span>                &quot;flag&quot;: 2,</span></span>
+<span class="line"><span>                &quot;discuss_roomid&quot;: 17654,</span></span>
+<span class="line"><span>                &quot;realpos&quot;: 1,</span></span>
+<span class="line"><span>                &quot;dynamic_fei&quot;: 1,</span></span>
+<span class="line"><span>                &quot;word&quot;: &quot;00后发朋友圈吐槽公司被开除&quot;,</span></span>
+<span class="line"><span>                &quot;star_name&quot;: {},</span></span>
+<span class="line"><span>                &quot;emoticon&quot;: &quot;&quot;,</span></span>
+<span class="line"><span>                &quot;rank&quot;: 0</span></span>
+<span class="line"><span>            },</span></span>
+<span class="line"><span>            {</span></span>
+<span class="line"><span>                &quot;num&quot;: 1541864,</span></span>
+<span class="line"><span>                &quot;star_word&quot;: 0,</span></span>
+<span class="line"><span>                &quot;expand&quot;: 0,</span></span>
+<span class="line"><span>                &quot;ad_info&quot;: &quot;&quot;,</span></span>
+<span class="line"><span>                &quot;subject_querys&quot;: &quot;&quot;,</span></span>
+<span class="line"><span>                &quot;channel_type&quot;: &quot;&quot;,</span></span>
+<span class="line"><span>                &quot;label_name&quot;: &quot;&quot;,</span></span>
+<span class="line"><span>                &quot;topic_flag&quot;: 1,</span></span>
+<span class="line"><span>                &quot;mid&quot;: &quot;4815668962395475&quot;,</span></span>
+<span class="line"><span>                &quot;emoticon&quot;: &quot;&quot;,</span></span>
+<span class="line"><span>                &quot;category&quot;: &quot;社会新闻&quot;,</span></span>
+<span class="line"><span>                &quot;raw_hot&quot;: 1541864,</span></span>
+<span class="line"><span>                &quot;note&quot;: &quot;牙不齐可能是因为脸小&quot;,</span></span>
+<span class="line"><span>                &quot;word_scheme&quot;: &quot;#牙不齐可能是因为脸小#&quot;,</span></span>
+<span class="line"><span>                &quot;flag&quot;: 0,</span></span>
+<span class="line"><span>                &quot;subject_label&quot;: &quot;&quot;,</span></span>
+<span class="line"><span>                &quot;fun_word&quot;: 0,</span></span>
+<span class="line"><span>                &quot;onboard_time&quot;: 1663630402,</span></span>
+<span class="line"><span>                &quot;word&quot;: &quot;牙不齐可能是因为脸小&quot;,</span></span>
+<span class="line"><span>                &quot;star_name&quot;: {},</span></span>
+<span class="line"><span>                &quot;realpos&quot;: 2,</span></span>
+<span class="line"><span>                &quot;rank&quot;: 1   // 这里的&gt;&quot;rank&quot;: 1&lt;不能写成&gt;&quot;rank&quot;: 1,&lt; 如果多一个逗号是错误的, 相应的, 每一级最后一个字典|列表的后面也都不能跟逗号</span></span>
+<span class="line"><span>            }</span></span>
+<span class="line"><span>        ]</span></span>
+<span class="line"><span>    }</span></span>
+<span class="line"><span>}</span></span></code></pre><div class="line-numbers" aria-hidden="true" style="counter-reset:line-number 0;"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><p>在python中, 可以使用json模块来实现python的字典|列表与json结构的转换</p><div class="language- line-numbers-mode" data-highlighter="shiki" data-ext="" style="--shiki-light:#383A42;--shiki-dark:#abb2bf;--shiki-light-bg:#FAFAFA;--shiki-dark-bg:#282c34;"><pre class="shiki shiki-themes one-light one-dark-pro vp-code"><code class="language-"><span class="line"><span>import json</span></span>
+<span class="line"><span>import requests</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>general_json = requests.get(&quot;https://weibo.com/ajax/side/hotSearch&quot;)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span># general json to python struct</span></span>
+<span class="line"><span>python_struct = json.loads(general_json)</span></span>
+<span class="line"><span>print(python_struct)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span># python_struct to general json</span></span>
+<span class="line"><span>general_json = json.dumps(python_struct)</span></span>
+<span class="line"><span>print(general_json)</span></span></code></pre><div class="line-numbers" aria-hidden="true" style="counter-reset:line-number 0;"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div>`,11)]])}var s=r(a,[[`render`,o]]);export{i as _pageData,s as default};
