@@ -47,6 +47,22 @@ order: 7
 
 洋楼为主，交通便利，很多人来拍照打卡，特别的景观是爱心树。
 
+## 广州文化公园
+
+📌 中国广东省广州市荔湾区西堤二马路37号(近西堤邮局)
+
+🚇 `6号线｜文化公园`{.inline-code style="background-color:#6e0346;color:#ffffff;"} `8号线｜文化公园`{.inline-code style="background-color:#00858a;color:#ffffff;"}
+
+小公园，有个舞台，节日可能会有节目表演，有时候有花卉展览，挺有氛围。
+
+### 广州十三行博物馆
+
+📌 中国广东省广州市荔湾区岭南街道西堤二马路37号文化公园管理处
+
+🎫 免费
+
+常设展览有“清代广州十三行历史展”和“王恒、冯杰伉俪捐赠的十三行时期文物专室陈列展”。
+
 ## 芳村
 
 🚇 `1号线｜芳村`{.inline-code style="background-color:#edcf3b;color:#000000;"} `11号线｜芳村`{.inline-code style="background-color:#F5BB17;color:#000000;"} `22号线｜芳村`{.inline-code style="background-color:#d14d23;color:#ffffff;"}
